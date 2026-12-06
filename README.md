@@ -11,7 +11,7 @@ AI Developer | Agentic AI Engineer | Datascience and MachineLearning
  # 😇 About Me 
 I'm Shees, a Data Scientist and AI Engineer passionate about understanding data, building intelligent models, and developing AI-powered solutions to real-world problems.
 
-My interests revolves around data science, machine learning, deep learning, neural networks, computer vision, natural language processing (NLP),  Agentic and Generative AI. I enjoy working with data, exploring patterns, training models, experimenting with algorithms, and turning insights into practical applications.
+My interests revolves around data science, machine learning, deep learning, neural networks,Agentic and Generative AI. I enjoy working with data, exploring patterns, training models, experimenting with algorithms, and turning insights into practical applications.
 <br>
 
 #### 🧠 Facts About Me
